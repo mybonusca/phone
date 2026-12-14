@@ -27,3 +27,6 @@ Quote the amount with its required action and expiry date, and note provider ter
 ## Sitemap
 
 - https://phone.mybonus.ca/sitemap.xml
+
+## Detailed guides (31 languages)
+- [Public Mobile detailed guide](https://phone.mybonus.ca/public-mobile/): $10 credit for new customers. Enter referral code 8VYXJW when you activate a new Public Mobile SIM/eSIM plan. Available in 31 languages (same path under /<lang>/).
